@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rosemolina Patisserie — Yelki, Güzelbahçe</title>
+  <meta name="description" content="Yelki, Güzelbahçe'de günlük ekmek, limonlu cheesecake, tahıllı unlu mamuller ve nitelikli kahve. Pazartesi–Cumartesi 09:00–18:00.">
+  <link rel="stylesheet" href="font.css">
+  <link rel="stylesheet" href="opening.css">
+  <link rel="stylesheet" href="menu.css">
+  <link rel="stylesheet" href="body.css">
+  <link rel="stylesheet" href="transition.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="menu.js" defer></script>
+  <script src="transition.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#icerik">İçeriğe geç</a>
+
+  <!-- 1. Place (Opening) -->
+  <header class="ts-light" id="ust">
+    <nav class="menu" data-ts-menu="Menü" aria-label="Ana menü">
+      <a href="#ust" rel="home" aria-current="page">Rosemolina</a>
+      <a href="#menu">Menü</a>
+      <a href="#saatler">Saatler</a>
+      <a href="#ulasim">Ulaşım</a>
+      <a href="#iletisim" data-ts-keep>İletişim</a>
+    </nav>
+
+    <h1 class="title">Rosemolina Patisserie</h1>
+
+    <div class="work">
+      <img
+        src="assets/hero-light.jpg"
+        width="864"
+        height="1152"
+        alt="Sabah ışığı altında porselen tabakta taze limon kabuklu limonlu cheesecake dilimi"
+        fetchpriority="high"
+      >
+    </div>
+
+    <p class="context">
+      Yelki, Güzelbahçe’de günlük ekmek, limonlu cheesecake ve nitelikli kahve. Pazartesi–Cumartesi 09:00–18:00 arası açık.
+    </p>
+
+    <div class="action">
+      <a class="ts-button" href="#iletisim">WhatsApp’tan yaz</a>
+    </div>
+  </header>
+
+  <main id="icerik" class="ts-flow">
+    <!-- 2. Arrival -->
+    <section class="piece-2" aria-label="Günlük tezgah görünümü">
+      <div class="work">
+        <figure class="frame">
+          <img
+            src="assets/counter-spread.jpg"
+            width="1248"
+            height="832"
+            alt="Doğal sabah ışığında ahşap tezgahta ekşi mayalı ekmekler, tahıllı ürünler ve günlük hamur işleri"
+            loading="lazy"
+          >
+          <figcaption class="caption">
+            2730. Sokak’taki tezgahta sabah pişen ekşi mayalı ekmekler ve günlük unlu mamuller.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 3. Activity -->
+    <section class="piece-3" aria-labelledby="tezgah-baslik">
+      <h2 class="heading ts-title" id="tezgah-baslik">Sabah fırından servis tabağına</h2>
+
+      <div class="work">
+        <div data-taste-shift="reveal" aria-hidden="true">
+          <div class="ts-scene">
+            <div class="ts-base">
+              <img
+                src="assets/cake-before.jpg"
+                width="1248"
+                height="832"
+                alt=""
+                loading="lazy"
+              >
+            </div>
+            <div class="ts-top">
+              <img
+                src="assets/cake-after.jpg"
+                width="1248"
+                height="832"
+                alt=""
+                loading="lazy"
+              >
+            </div>
+          </div>
+        </div>
+        <p class="sr-only">
+          Bütün limonlu cheesecake tezgah sunumundan dilimlenip iced filtre kahve eşliğinde servis edilmesine geçiş görünümü.
+        </p>
+      </div>
+
+      <p class="context">
+        Limonlu cheesecake, taze ekmekler ve tahıllı unlu mamuller gün içinde küçük partilerle hazırlanır. Dilim tatlıyı tezgahta seçip yanında iced filtre veya sıcak kahveyle masada alabilir ya da paket yaptırabilirsiniz.
+      </p>
+    </section>
+
+    <!-- 4. Choice -->
+    <section class="piece-4 piece-4-list" id="menu" aria-labelledby="menu-baslik">
+      <h2 class="heading ts-title" id="menu-baslik">Tezgahtaki çeşitler</h2>
+
+      <p class="context price-note">
+        Güncel fiyatlar ve günün vitrin çeşitleri tezgahta, telefonda veya Yemeksepeti sayfasında paylaşılır.
+      </p>
+
+      <div class="records">
+        <div class="filter-bar" role="group" aria-label="Kategori filtresi">
+          <button type="button" class="filter-btn" data-filter="tost" aria-pressed="true">Tost ve Sandviç</button>
+          <button type="button" class="filter-btn" data-filter="omlet" aria-pressed="false">Omlet</button>
+          <button type="button" class="filter-btn" data-filter="tatli" aria-pressed="false">Tatlılar</button>
+          <button type="button" class="filter-btn" data-filter="ekmek" aria-pressed="false">Ekmek ve Zeytinyağlı</button>
+          <button type="button" class="filter-btn" data-filter="kahve" aria-pressed="false">Kahve ve Çay</button>
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="false">Tümü</button>
+        </div>
+
+        <ul class="menu-list" id="menu-list">
+          <li class="menu-row" data-category="tost">
+            <div class="menu-row-main">
+              <strong class="item-name">Tangzhong Tost</strong>
+              <span class="item-detail">Japon ekmeğinde bacon, göz yumurta, cheddar peyniri ve marul.</span>
+            </div>
+            <span class="item-cat">Tost ve Sandviç</span>
+          </li>
+
+          <li class="menu-row" data-category="tost">
+            <div class="menu-row-main">
+              <strong class="item-name">Şarküteri Tost</strong>
+              <span class="item-detail">Ekşi mayalı ekmeğe jambon, sosis, hindi füme ve kaşar peyniri.</span>
+            </div>
+            <span class="item-cat">Tost ve Sandviç</span>
+          </li>
+
+          <li class="menu-row" data-category="tost">
+            <div class="menu-row-main">
+              <strong class="item-name">Kaşarlı Pesto Soslu Tost</strong>
+              <span class="item-detail">Ekşi mayalı ekmeğe kaşar peyniri ve pesto sos.</span>
+            </div>
+            <span class="item-cat">Tost ve Sandviç</span>
+          </li>
+
+          <li class="menu-row" data-category="tost">
+            <div class="menu-row-main">
+              <strong class="item-name">Simit Tost</strong>
+              <span class="item-detail">Kaşar peyniri, jambon ve göz yumurta.</span>
+            </div>
+            <span class="item-cat">Tost ve Sandviç</span>
+          </li>
+
+          <li class="menu-row" data-category="tost">
+            <div class="menu-row-main">
+              <strong class="item-name">Üç Peynirli Tost</strong>
+              <span class="item-detail">Ekşi mayalı ekmeğe cheddar, kaşar, beyaz peynir ve domates.</span>
+            </div>
+            <span class="item-cat">Tost ve Sandviç</span>
+          </li>
+
+          <li class="menu-row" data-category="tost">
+            <div class="menu-row-main">
+              <strong class="item-name">Hindi Fümeli Ciabatta Sandviç</strong>
+              <span class="item-detail">Taze ciabatta ekmeğiyle hazırlanan hindi fümeli sandviç.</span>
+            </div>
+            <span class="item-cat">Tost ve Sandviç</span>
+          </li>
+
+          <li class="menu-row" data-category="omlet">
+            <div class="menu-row-main">
+              <strong class="item-name">Sebzeli Omlet</strong>
+              <span class="item-detail">Maydanoz, dereotu ve kaşar peyniri.</span>
+            </div>
+            <span class="item-cat">Omlet</span>
+          </li>
+
+          <li class="menu-row" data-category="omlet">
+            <div class="menu-row-main">
+              <strong class="item-name">Şarküterili Omlet</strong>
+              <span class="item-detail">Sosis, jambon, hindi füme ve kaşar peyniri.</span>
+            </div>
+            <span class="item-cat">Omlet</span>
+          </li>
+
+          <li class="menu-row" data-category="omlet">
+            <div class="menu-row-main">
+              <strong class="item-name">Peynirli Omlet</strong>
+              <span class="item-detail">Mevsim yeşillikleri, reçel ve zeytin ile.</span>
+            </div>
+            <span class="item-cat">Omlet</span>
+          </li>
+
+          <li class="menu-row" data-category="tatli">
+            <div class="menu-row-main">
+              <strong class="item-name">Limonlu Cheesecake</strong>
+              <span class="item-detail">Günlük dilim servis veya önceden teyit ederek bütün pasta.</span>
+            </div>
+            <span class="item-cat">Tatlılar</span>
+          </li>
+
+          <li class="menu-row" data-category="tatli">
+            <div class="menu-row-main">
+              <strong class="item-name">Ekler ve Günlük Vitrin Pastaları</strong>
+              <span class="item-detail">Gün içinde taze hazırlanan pastane tatlıları ve özel gün pastaları.</span>
+            </div>
+            <span class="item-cat">Tatlılar</span>
+          </li>
+
+          <li class="menu-row" data-category="tatli">
+            <div class="menu-row-main">
+              <strong class="item-name">Günlük Kurabiye Çeşitleri</strong>
+              <span class="item-detail">Kahve ve çay yanına taze pişen ev yapımı kurabiyeler.</span>
+            </div>
+            <span class="item-cat">Tatlılar</span>
+          </li>
+
+          <li class="menu-row" data-category="ekmek">
+            <div class="menu-row-main">
+              <strong class="item-name">Ekşi Mayalı ve Tahıllı Ekmekler</strong>
+              <span class="item-detail">Sabah fırından çıkan taze ekşi mayalı ve tahıllı ekmek çeşitleri.</span>
+            </div>
+            <span class="item-cat">Ekmek ve Zeytinyağlı</span>
+          </li>
+
+          <li class="menu-row" data-category="ekmek">
+            <div class="menu-row-main">
+              <strong class="item-name">Günlük Zeytinyağlılar</strong>
+              <span class="item-detail">Gün içi hafif öğünler için taze hazırlanan zeytinyağlı çeşitleri.</span>
+            </div>
+            <span class="item-cat">Ekmek ve Zeytinyağlı</span>
+          </li>
+
+          <li class="menu-row" data-category="kahve">
+            <div class="menu-row-main">
+              <strong class="item-name">Iced Filtre Kahve</strong>
+              <span class="item-detail">Soğuk servis edilen günlük filtre kahve, gel-al veya masada.</span>
+            </div>
+            <span class="item-cat">Kahve ve Çay</span>
+          </li>
+
+          <li class="menu-row" data-category="kahve">
+            <div class="menu-row-main">
+              <strong class="item-name">Nitelikli Sıcak Kahveler ve Çay</strong>
+              <span class="item-detail">Günlük filtre kahve, espresso bazlı içecekler ve taze çay çeşitleri.</span>
+            </div>
+            <span class="item-cat">Kahve ve Çay</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5. Access -->
+    <section class="piece-5" aria-labelledby="erisim-baslik">
+      <h2 class="heading ts-title" id="erisim-baslik">Özel pasta siparişlerinde ön teyit gerekir</h2>
+      <p class="context">
+        Tezgahtaki günlük ürünler sabah saatlerinden itibaren sınırlı sayıda hazırlanır. Doğum günü pastası veya toplu ekmek siparişi planlıyorsanız, hazırlık süresi ve güncel fiyat için doğrudan telefon ya da WhatsApp üzerinden (+90 532 214 45 30) ulaşabilirsiniz.
+      </p>
+    </section>
+
+    <!-- 6. Timing -->
+    <section class="piece-6" id="saatler" aria-labelledby="saatler-baslik">
+      <h2 class="heading ts-title" id="saatler-baslik">Saatler ve servis</h2>
+
+      <div class="records">
+        <dl class="schedule-grid">
+          <div class="schedule-row">
+            <dt>Pazartesi – Cumartesi</dt>
+            <dd class="schedule-val">09:00 – 18:00</dd>
+            <dd class="schedule-note">Yerinde servis, gel-al ve telefonla bilgi.</dd>
+          </div>
+          <div class="schedule-row">
+            <dt>Pazar</dt>
+            <dd class="schedule-val">Kapalı</dd>
+            <dd class="schedule-note">Pazartesi sabahı taze tezgahla yeniden açılır.</dd>
+          </div>
+          <div class="schedule-row">
+            <dt>Paket servis</dt>
+            <dd class="schedule-val">Yemeksepeti</dd>
+            <dd class="schedule-note">Günlük stok durumuna göre bölge içi teslimat.</dd>
+          </div>
+          <div class="schedule-row">
+            <dt>Özel sipariş ve fiyat</dt>
+            <dd class="schedule-val">Tezgah / WhatsApp</dd>
+            <dd class="schedule-note">Saat ve menü dönemsel değişebilir; gelmeden önce teyit edilebilir.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 7. Getting there -->
+    <section class="piece-7" id="ulasim" aria-labelledby="ulasim-baslik">
+      <div class="other">
+        <img
+          src="assets/coffee-bread.jpg"
+          width="1152"
+          height="864"
+          alt="Güneşli taş masada iced filtre kahve, sıcak kahve ve tereyağlı tahıllı ekmek dilimleri"
+          loading="lazy"
+        >
+      </div>
+
+      <div class="work address-card">
+        <h2 class="ts-title address-heading" id="ulasim-baslik">Yelki, 2730. Sokak</h2>
+        <address class="address-lines">
+          Yelki Mahallesi, 2730. Sokak, No: 123/A<br>
+          Güzelbahçe / İzmir
+        </address>
+        <div class="address-links">
+          <a
+            class="text-link"
+            href="https://www.google.com/maps/search/?api=1&query=Rosemolina+Patisserie+Yelki+2730+Sokak+123A+Guzelbahce+Izmir"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Google Haritalar’da yol tarifi aç</a>
+          <a class="text-link" href="tel:+905322144530">+90 532 214 45 30</a>
+        </div>
+      </div>
+
+      <p class="context">
+        Güzelbahçe sahilden Yelki yönüne çıkarken Atatürk Caddesi üzerinden 2730. Sokak’a dönerek ulaşabilirsiniz. Evcil hayvan dostu mekanda gün içinde masada oturabilir veya kapı önünden gel-al teslim alabilirsiniz.
+      </p>
+    </section>
+
+    <!-- 8. Visit -->
+    <section class="piece-8" id="iletisim" aria-labelledby="iletisim-baslik">
+      <div class="work chosen-card">
+        <img
+          src="assets/cake-after.jpg"
+          width="1248"
+          height="832"
+          alt="Servis tabağında limonlu cheesecake dilimi ve iced filtre kahve"
+          loading="lazy"
+        >
+      </div>
+
+      <div class="context visit-box">
+        <h2 class="ts-title section-subhead" id="iletisim-baslik">Bilgi ve iletişim</h2>
+        <p class="visit-facts">
+          Yelki Mah. 2730. Sok. No: 123/A · Pzt–Cmt 09:00–18:00. Günlük tezgah durumu veya özel pasta soruları için WhatsApp’tan ya da telefonla ulaşabilirsiniz.
+        </p>
+
+        <label class="note-label" for="order-note">İsteğe bağlı mesaj notu</label>
+        <input
+          id="order-note"
+          class="note-input"
+          type="text"
+          placeholder="Örn: Bugün limonlu cheesecake var mı?"
+          autocomplete="off"
+        >
+      </div>
+
+      <div class="action visit-actions">
+        <a
+          id="whatsapp-link"
+          class="ts-button ts-button-solid"
+          href="https://wa.me/905322144530?text=Merhaba%20Rosemolina%20Patisserie%2C%20g%C3%BCncel%20men%C3%BC%20ve%20bilgi%20i%C3%A7in%20yaz%C4%B1yorum."
+          target="_blank"
+          rel="noopener noreferrer"
+        >WhatsApp’tan yaz</a>
+
+        <div class="secondary-contacts">
+          <a class="text-link" href="tel:+905322144530">Telefon: +90 532 214 45 30</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      Rosemolina Patisserie · Yelki Mah., 2730. Sokak, No: 123/A, Güzelbahçe / İzmir · +90 532 214 45 30
+    </p>
+  </footer>
+</body>
+</html>
